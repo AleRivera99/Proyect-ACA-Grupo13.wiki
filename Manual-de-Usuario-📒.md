@@ -1,4 +1,5 @@
-![logoNutricion](https://user-images.githubusercontent.com/54407311/177455976-512f2e35-4dad-4720-9699-0baa7261a842.png)
+
+![logoNutricion](https://user-images.githubusercontent.com/54407311/177456228-70252e51-d720-4dc2-9811-672f81a964e8.png)
 
 ***
 
