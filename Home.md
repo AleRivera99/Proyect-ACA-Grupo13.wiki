@@ -8,7 +8,7 @@ El proyecto consiste en una plataforma tipo blog en donde cada usuario, después
 ---
 ###   **Licencia utilizada**
 **MIT**
----
+***
 ###   **Integrantes y roles**
 * Andrea Pamela Ochoa Figueroa 00094118 Rol: Líder
 * Francisco José Cornejo Escalante 00105018 Rol: Developer
