@@ -1,15 +1,15 @@
-## Descripción del proyecto
+###  Descripción del proyecto
 El proyecto consiste en una plataforma tipo blog en donde cada usuario, después de hacer un registro podrá postear tips saludables, recetas y rutinas de ejercicio para llevar una vida más saludable. Proyecto desde CERO.
 
-##  Objetivos
+###   Objetivos
 * Dar o compartir tips a las demás personas
 * Promover el tener una vida sana 
 * Compartir conocimientos de recetas y rutinas
 
-##  Licencia utilizada
+###   Licencia utilizada
 **MIT**
 
-##  Integrantes y roles
+###   Integrantes y roles
 * Andrea Pamela Ochoa Figueroa 00094118 Rol: Líder
 * Francisco José Cornejo Escalante 00105018 Rol: Developer
 * Alejandro Ernesto Renderos Mejía 00309018 Rol: Developer
