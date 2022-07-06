@@ -15,3 +15,7 @@ El proyecto consiste en una plataforma tipo blog en donde cada usuario, después
 * Alejandro Ernesto Renderos Mejía 00309018 Rol: Developer
 * Alejandro Enrique Rivera Vásquez 00011218 Rol: Developer
 * Rodrigo Arévalo Najarro 00303318 Rol: Developer
+
+***
+
+***
