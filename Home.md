@@ -2,9 +2,9 @@
 El proyecto consiste en una plataforma tipo blog en donde cada usuario, después de hacer un registro podrá postear tips saludables, recetas y rutinas de ejercicio para llevar una vida más saludable. Proyecto desde CERO.
 
 ###   **Objetivos**
-1. * Dar o compartir tips a las demás personas
-2. * Promover el tener una vida sana 
-3. * Compartir conocimientos de recetas y rutinas
+1. Dar o compartir tips a las demás personas
+1. Promover el tener una vida sana 
+1. Compartir conocimientos de recetas y rutinas
 
 ###   **Licencia utilizada**
 **MIT**
