@@ -4,6 +4,9 @@
 - portada
 - calorias
 - image
+
+***
+
 ### Dietas
 - Nombre de la dieta
 - Ingredientes
