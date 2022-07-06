@@ -1,10 +1,10 @@
-Recetas
+### Recetas
 - Nombre receta
 - ingredientes
 - portada
 - calorias
 - image
-Dietas
+### Dietas
 - Nombre de la dieta
 - Ingredientes
 - portada
