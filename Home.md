@@ -1,3 +1,5 @@
+
+![iconCalendar](https://user-images.githubusercontent.com/54407311/177445948-4489d452-bef3-4c40-aca8-ed9e450560a3.jpeg)
 ###  **Descripción del proyecto**
 El proyecto consiste en una plataforma tipo blog en donde cada usuario, después de hacer un registro podrá postear tips saludables, recetas y rutinas de ejercicio para llevar una vida más saludable. Proyecto desde CERO.
 
