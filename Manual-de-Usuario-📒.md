@@ -28,7 +28,7 @@ Se visualiza los doctores y creadores de la pagina con su respectiva informació
 ***
 
 ### Inicio de Sesión
-La pantalla para iniciar sesión 
+La pantalla para iniciar sesión una ves siendo registrado
 ![df1d26b5-3f06-4795-90ed-7be04b0847b9](https://user-images.githubusercontent.com/54407311/177457365-b5aca606-d6d8-41ee-b13d-4810a13e1594.jpg)
 
 ***
